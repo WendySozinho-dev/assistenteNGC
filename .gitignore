@@ -1,0 +1,4 @@
+*.onnx
+*.gguf
+*teste*
+*.json
