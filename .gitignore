@@ -2,3 +2,9 @@
 *.gguf
 *teste*
 *.json
+*testes/
+*.swp
+*.pyc
+*__pycache__/
+_quarentena/
+
