@@ -9,14 +9,6 @@ from tools.Get_input import get_input
 from SecondaryFunctions import *
 
 
-def error(txt):
-	print(f'error \033[31m{txt}\033[m ocurred')
-
-def success(txt):
-	print(f'\033[32m{txt}\033[m')
-
-def warning(txt):
-	print(f'warning, \033[33m{txt}\033[m')
 
 def setings_saver(seting):
 	if seting == 'gguf_path':
@@ -87,12 +79,15 @@ if __name__=='__main__':
 						warning('invalid option, try again')
 					elif user_input >=0 and user_input <= len(llm_name):
 						break
-					
-					
-				
-
-				
+				if user_input >0:
 				# loading the model
-				
+				model = load_model(setings['model_details'])
+
+
+		if user_input == 3:
+			setings_options = ('model options','save options','load options')
+			menu(items=setings_options,header = 'options')
+			while True:
+				pass
 				
 
